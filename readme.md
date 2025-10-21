@@ -38,5 +38,4 @@ This app follows the **MVVM (Model–View–ViewModel)** architecture:
 
 ---
 
-If you want, I can add sections for `Installation`, `Screenshots`, `Contributing`, or a sample `LICENSE` — tell me which you'd like next.
 
